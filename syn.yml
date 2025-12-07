@@ -582,7 +582,7 @@ clockPeriodby5: &CLK_PERIOD_BY_5 "4.0" # used for pin delays, update accordingly
   # - "/scratch/cs199-cfh/caliptra-rtl/src/integration/rtl/caliptra_top.sv"
 
 verilogSrc: &VERILOG_SRC
-  - "/scratch/cs199-cfh/sky130-hammer/src/caliptra_top_preproc.sv"
+  - "/scratch/cs199-eda/sky130-hammer/src/caliptra_top_preproc.sv"
 
   # Add more source files here if you need
 

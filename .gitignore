@@ -125,3 +125,7 @@ $RECYCLE.BIN/
 *.lnk
 
 
+hammer-vlsi-*.log
+output.json
+*.swp
+*.swo
